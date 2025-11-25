@@ -1,0 +1,77 @@
+/* Estilo general */
+body {
+  font-family: Arial, sans-serif;
+  margin: 2rem;
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #2f6fb3;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  color: #2f6fb3;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* Base para todas las tablas */
+table {
+  border-collapse: collapse;
+  margin: 1rem auto;
+  width: 40%;              /* ← más estrecha */
+  min-width: 280px;        /* límite mínimo para pantallas pequeñas */
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 0.5em;
+}
+
+/* === TABLAS CON BORDE === */
+.borde th, 
+.borde td {
+  border: 1px solid #41a0ff;
+}
+
+.borde thead {
+  border: 2px solid #41a0ff;
+}
+
+/* === TABLAS CEBRA === */
+.cebra thead {
+  background-color: #2f6fb3;
+  color: white;
+}
+
+.cebra tbody tr:nth-child(odd) {
+  background-color: #abe3fd;
+  color: black;
+}
+
+.cebra tbody tr:nth-child(even) {
+  background-color: white;
+  color: black;
+}
+
+/* === EFECTO HOVER === */
+.hover tbody tr:hover {
+  background-color: beige;
+}
+
+/* === ALINEACIÓN DE TEXTO === */
+.izquierda { text-align: left; }
+.derecha   { text-align: right; }
+.centrar   { text-align: center; }
+
+/* Mejor visualización */
+table, th, td {
+  border-collapse: collapse;
+}
